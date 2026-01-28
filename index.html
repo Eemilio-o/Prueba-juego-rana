@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Frogger - Cruza la Calle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+
+        <!-- UI Overlay -->
+        <div id="ui-layer">
+            <div id="score-board">
+                <div class="score-item">
+                    <span class="label">SCORE</span>
+                    <span id="score-value">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">HIGH SCORE</span>
+                    <span id="highscore-value">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">LIVES</span>
+                    <span id="lives-value">3</span>
+                </div>
+            </div>
+
+            <div id="start-screen" class="screen active">
+                <h1 class="game-title">NEON <span class="highlight">CROSSING</span></h1>
+                <p class="instruction">Usa las flechas o WASD para moverte</p>
+                <button id="start-btn" class="glow-btn">COMENZAR</button>
+            </div>
+
+            <div id="game-over-screen" class="screen">
+                <h2 class="title-over">GAME OVER</h2>
+                <div class="final-score">Puntuación: <span id="final-score-value">0</span></div>
+                <button id="restart-btn" class="glow-btn">REINTENTAR</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
